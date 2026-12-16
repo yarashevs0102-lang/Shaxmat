@@ -332,7 +332,7 @@ function endGame(res){
 }
 let played=0;
 // Reklama: Adsgram'dan blockId olgach shu yerga yozing (masalan "int-12345")
-const ADSGRAM_BLOCK_ID="int-65918";
+const ADSGRAM_BLOCK_ID="int-65928";
 function maybeAd(next){played++;
  if(ADSGRAM_BLOCK_ID&&window.Adsgram&&played%2===0){try{window.Adsgram.init({blockId:ADSGRAM_BLOCK_ID}).show().then(next).catch(next);return;}catch(e){}}
  next();}
